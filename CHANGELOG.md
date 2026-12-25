@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/parin1213/helpdora/compare/v1.0.0...v1.0.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **ci:** pin build and release actions to commit SHAs ([67292d2](https://github.com/parin1213/helpdora/commit/67292d26d0f4bb4d068da3fccdb75f4b0b85b8f9))
+
 ## [1.0.0](https://github.com/parin1213/helpdora/compare/v0.2.0...v1.0.0) (2026-11-10)
 
 
